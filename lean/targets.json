@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "5e514c203f32aca7b219ceae3ef68b85189f9e42eee1e8430cf3798961276a5a",
-      "source": {
-        "revision": "9c92575ba927b4e1cc9d4e73cd7e97a1073aef3a",
-        "path": "README.md",
-        "sha256": "cf59332b9516662f4b8f091ce293a9a8c317218231db1a6679ddb5a58e01addb",
-        "authors": [
-          "Xiang Fang",
-          "Shengzhao Hou"
-        ],
-        "locator": "Section 5.4, PDF p. 12, closing sentence, Schwartz class clause",
-        "prior_credit": "Fang and Hou posed this question. Their Theorem 1.1 establishes arbitrary finite-family ambiguity in L². The rational-slope construction of Andreys and Jaming and the three-direction result of Carmeli, Heinosaari, Schultz and Toigo give special cases."
-      },
       "reading": {
         "en": {
           "statement": "For every finite family of quadratures on one oscillator, do there exist two orthogonal unit vectors represented by Schwartz functions with identical complete probability laws in every direction of the family?",
@@ -36,7 +23,44 @@
           "title": "任意有限组正交分量测量的施瓦茨类泡利伙伴",
           "value": "判定光滑且迅速衰减的纯态在任意有限组正交分量测量下是否仍可能无法区分。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Repeated directions repeat the same law equality. For an empty menu, normalized even and odd Gaussian-polynomial states give orthogonal partners of both regularity classes.",
+        "correspondence": {
+          "conclusion": "For every finite family of quadratures on one oscillator, do there exist two orthogonal unit vectors represented by Schwartz functions with identical complete probability laws in every direction of the family?",
+          "correspondence": "The Lean witnesses are Schwartz maps. Their norms, inner product and amplitudes are those of their L² images. Equality of densities almost everywhere is equivalent to equality of all Borel probabilities. The source does not require the two witnesses to be line reflections of one another.",
+          "definitions": "Each direction is expressed as Q or P+sQ up to a nonzero real scale. The law is the squared modulus of the corresponding position or chirped Fourier amplitude. The unitary Fourier normalization of Mathlib uses cycles, related to the paper's angular frequencies by a common invertible measure pushforward.",
+          "hypotheses": "The Hilbert space is complex L² of the real line. A direction is a nonzero real combination of Q and P. Both states must have Schwartz representatives. The vectors may depend on the entire measurement family.",
+          "reviewer": "site-review-2uPzbJreE1-cOrVlGJF6lFZZJ1aqtbMgCg6qcAF3Kxw",
+          "scope": "Section 5.4, PDF p. 12, closing sentence, Schwartz class clause",
+          "source_statement": "For every finite family of quadratures on one oscillator, do there exist two orthogonal unit vectors represented by Schwartz functions with identical complete probability laws in every direction of the family?"
+        },
+        "dependencies": "Probability densities from Section 2 and Eq. (2.1), the change of direction in Lemma 2.2, and the distinction from the proof estimates in Proposition 4.3.",
+        "domains": "The Hilbert space is complex L² of the real line. A direction is a nonzero real combination of Q and P. Both states must have Schwartz representatives. The vectors may depend on the entire measurement family.",
+        "evidence": {
+          "audit_sha256": "3a9f1fc8a17380f4f0cd336c071c6ebbc315fe354c751951837ef81a4bef9cd6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "47fb0ac00ee4ff2db80ba2ba709a060fa6fb52970ed72a1421179498254418dd"
+        },
+        "nonvacuity": "A family with position, momentum, and arbitrary finite real slopes is in scope. The unrestricted L² result does not provide either regularity condition.",
+        "preparer": "site-publication-9c92575ba927b4e1cc9d4e73cd7e97a1073aef3a",
+        "reviewer": "site-review-2uPzbJreE1-cOrVlGJF6lFZZJ1aqtbMgCg6qcAF3Kxw",
+        "source_sha256": "cf59332b9516662f4b8f091ce293a9a8c317218231db1a6679ddb5a58e01addb",
+        "target_digest": "5e514c203f32aca7b219ceae3ef68b85189f9e42eee1e8430cf3798961276a5a"
+      },
+      "source": {
+        "authors": [
+          "Xiang Fang",
+          "Shengzhao Hou"
+        ],
+        "locator": "Section 5.4, PDF p. 12, closing sentence, Schwartz class clause",
+        "path": "README.md",
+        "prior_credit": "Fang and Hou posed this question. Their Theorem 1.1 establishes arbitrary finite-family ambiguity in L². The rational-slope construction of Andreys and Jaming and the three-direction result of Carmeli, Heinosaari, Schultz and Toigo give special cases.",
+        "revision": "9c92575ba927b4e1cc9d4e73cd7e97a1073aef3a",
+        "sha256": "cf59332b9516662f4b8f091ce293a9a8c317218231db1a6679ddb5a58e01addb"
+      },
+      "state": "ready",
+      "target_digest": "5e514c203f32aca7b219ceae3ef68b85189f9e42eee1e8430cf3798961276a5a"
     }
   }
 }
