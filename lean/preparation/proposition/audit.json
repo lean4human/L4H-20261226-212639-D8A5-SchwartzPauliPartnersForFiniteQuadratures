@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Pure position is represented separately. Finite slopes include zero for momentum and arbitrary real values for mixed lines.",
+      "clause": "schwartz-partners",
+      "conclusion": "The squared amplitudes of the Schwartz vectors coincide almost everywhere for every prescribed quadrature.",
+      "definitions": "SchwartzMap provides smooth rapid decay with all derivatives, and its L2 image supplies the state vector and inner product.",
+      "dependencies": "The metaplectic covariance and L2 chirp Fourier formulas are compatible. Schwartz regularity implies the finite-energy property by position and Fourier-side weights.",
+      "hypotheses": "The witnesses must each have unit L2 norm and be orthogonal in the complex Hilbert space.",
+      "nonvacuity": "Hermite combinations give explicit orthogonal Schwartz witnesses for commensurate angles and, by metaplectic covariance, up to three arbitrary lines.",
+      "quantifiers": "The finite direction family is universally quantified before choosing both Schwartz function witnesses.",
+      "scope_and_credit": "The regularity question is the Schwartz clause of the last sentence of Section 5.4. Existing commensurate and rational-slope constructions leave general directions open.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "47fb0ac00ee4ff2db80ba2ba709a060fa6fb52970ed72a1421179498254418dd",
+  "repository": "lean4human/L4H-20261226-212639-D8A5-SchwartzPauliPartnersForFiniteQuadratures",
+  "reviewer_operation": "site-review-2uPzbJreE1-cOrVlGJF6lFZZJ1aqtbMgCg6qcAF3Kxw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second target requires both witnesses in Schwartz space and tests normalization, orthogonality and all laws on their L2 images. Finite Hermite combinations and metaplectic conjugation verify the known special cases of commensurate angles and at most three arbitrary lines. A Schwartz Zak construction also works for finitely many rational cycle-normalized slopes together with position. This is the more restrictive regularity clause; its positive answer implies the first clause, while the fixed paper supplies neither unrestricted regularity result.",
+  "source_digest": "cf59332b9516662f4b8f091ce293a9a8c317218231db1a6679ddb5a58e01addb",
+  "target_id": "proposition"
+}
