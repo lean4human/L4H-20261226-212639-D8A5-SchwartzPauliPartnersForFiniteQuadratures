@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-212639-D8A5-SchwartzPauliPartnersForFiniteQuadratures",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5e514c203f32aca7b219ceae3ef68b85189f9e42eee1e8430cf3798961276a5a",
+      "source": {
+        "revision": "9c92575ba927b4e1cc9d4e73cd7e97a1073aef3a",
+        "path": "README.md",
+        "sha256": "cf59332b9516662f4b8f091ce293a9a8c317218231db1a6679ddb5a58e01addb",
+        "authors": [
+          "Xiang Fang",
+          "Shengzhao Hou"
+        ],
+        "locator": "Section 5.4, PDF p. 12, closing sentence, Schwartz class clause",
+        "prior_credit": "Fang and Hou posed this question. Their Theorem 1.1 establishes arbitrary finite-family ambiguity in L². The rational-slope construction of Andreys and Jaming and the three-direction result of Carmeli, Heinosaari, Schultz and Toigo give special cases."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every finite family of quadratures on one oscillator, do there exist two orthogonal unit vectors represented by Schwartz functions with identical complete probability laws in every direction of the family?",
+          "title": "Schwartz Pauli partners for any finite quadrature family",
+          "value": "Determines whether smooth rapidly decreasing pure states still exhibit ambiguity for every fixed finite quadrature menu."
+        },
+        "zh": {
+          "statement": "对于单个振子的任意有限组正交分量测量，是否存在两个由施瓦茨函数表示且彼此正交的单位态，使它们在组内每个方向上的完整概率分布都相同？",
+          "title": "任意有限组正交分量测量的施瓦茨类泡利伙伴",
+          "value": "判定光滑且迅速衰减的纯态在任意有限组正交分量测量下是否仍可能无法区分。"
+        }
+      }
+    }
+  }
 }
